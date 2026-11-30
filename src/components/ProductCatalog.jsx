@@ -78,35 +78,63 @@ function ProductCard({ product, onAddToCart, isBouquet = false }) {
 
 function ProductCatalog({ onAddToCart, onGoToBuilder }) {
 
-  // Our 4 curated bouquet types
+  // Signature curated bouquet collections (Exclusively: Red Rose, Chrysanthemum, Lily, Orchid, Baby's Breath)
   const bouquets = [
     {
       id: 201,
-      name: "The Signature Blush",
-      description: "Our #1 best-seller. Soft blush pink roses with white baby's breath & fresh eucalyptus. Pure elegance.",
-      price: 4500,
-      image: "/bouquet1-blush.jpg"
+      name: "The Classic Red Romance",
+      description: "Velvety fresh red roses cushioned in fluffy white baby's breath, wrapped in dramatic black matte paper.",
+      price: 4800,
+      image: "/bouquet-red-romance.jpg"
     },
     {
       id: 202,
-      name: "The Grand Romance",
-      description: "A showstopping 50+ deep red Ecuadorian roses wrapped in dramatic black matte paper with gold ribbon.",
-      price: 8500,
-      image: "/bouquet2-romance.jpg"
+      name: "White Lily & Baby's Breath Serenity",
+      description: "Majestic, fragrant white oriental lilies nestled in a delicate cloud of fresh baby's breath with soft pink wrap.",
+      price: 5500,
+      image: "/bouquet-lily-serenity.jpg"
     },
     {
       id: 203,
-      name: "Lavender Dreams",
-      description: "Dreamy purple roses, white lisianthus & fragrant lavender in French frosted tissue wrapping.",
-      price: 6000,
-      image: "/bouquet3-lavender.jpg"
+      name: "Royal Orchid Elegance",
+      description: "Graceful, long-lasting exotic orchid stems accented with ethereal baby's breath in frosted luxury wrap.",
+      price: 6200,
+      image: "/bouquet-orchid-elegance.jpg"
     },
     {
       id: 204,
-      name: "Sunshine Morning",
-      description: "Bright yellow roses & sunflowers with eucalyptus greenery wrapped in natural kraft paper.",
-      price: 4000,
-      image: "/bouquet4-sunshine.jpg"
+      name: "Golden Chrysanthemum Sunshine",
+      description: "Vibrant, uplifting chrysanthemums paired with fluffy baby's breath in natural eco-chic kraft wrapping.",
+      price: 3800,
+      image: "/bouquet-chrysanthemum-sunshine.jpg"
+    },
+    {
+      id: 205,
+      name: "Pure Whisper Baby's Breath Cloud",
+      description: "An ethereal, dreamy giant cloud bouquet of pure white baby's breath (Gypsophila) tied with a satin ribbon.",
+      price: 3500,
+      image: "/bouquet-babys-breath-cloud.jpg"
+    },
+    {
+      id: 206,
+      name: "The Imperial Rose & Lily Harmony",
+      description: "Our grandest arrangement combining bold crimson red roses, fragrant oriental lilies, and baby's breath.",
+      price: 6800,
+      image: "/bouquet-rose-lily-harmony.jpg"
+    },
+    {
+      id: 207,
+      name: "Rose & Chrysanthemum Delight",
+      description: "Velvety red roses harmonized with crisp white chrysanthemums and airy baby's breath in Korean style wrap.",
+      price: 4500,
+      image: "/bouquet-rose-chrysanthemum.jpg"
+    },
+    {
+      id: 208,
+      name: "Orchid & Lily Whispering Grace",
+      description: "A premium statement arrangement featuring exotic orchid sprays, fragrant white lilies, and baby's breath.",
+      price: 6500,
+      image: "/bouquet-orchid-whisper.jpg"
     }
   ];
 
@@ -157,7 +185,7 @@ function ProductCatalog({ onAddToCart, onGoToBuilder }) {
           <div className="catalog-header">
             <span className="category-tag">💐 Signature Collections</span>
             <h2>Browse <span className="text-gradient">Our Bouquets</span></h2>
-            <p>Four signature curated bouquets, handcrafted fresh upon pre-order. Each comes with a complimentary Voice QR tag.</p>
+            <p>Signature curated bouquets handcrafted fresh upon pre-order with our fresh Red Roses, Lilies, Orchids, Chrysanthemums &amp; Baby's Breath. Each comes with a complimentary Voice QR tag.</p>
           </div>
 
           <div className="product-grid bouquet-grid">
