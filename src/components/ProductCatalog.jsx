@@ -78,63 +78,73 @@ function ProductCard({ product, onAddToCart, isBouquet = false }) {
 
 function ProductCatalog({ onAddToCart, onGoToBuilder }) {
 
-  // Signature curated bouquet collections (Exclusively: Red Rose, Chrysanthemum, Lily, Orchid, Baby's Breath)
+  // Curated bouquet collections: Original favourites + New bloom-specific designs
   const bouquets = [
+    // Original Available Collections
     {
       id: 201,
-      name: "The Classic Red Romance",
-      description: "Velvety fresh red roses cushioned in fluffy white baby's breath, wrapped in dramatic black matte paper.",
-      price: 4800,
-      image: "/bouquet-red-romance.jpg"
+      name: "The Signature Blush",
+      description: "Our #1 best-seller. Soft blush pink roses with white baby's breath & fresh eucalyptus. Pure elegance.",
+      price: 4500,
+      image: "/bouquet1-blush.jpg"
     },
     {
       id: 202,
-      name: "White Lily & Baby's Breath Serenity",
-      description: "Majestic, fragrant white oriental lilies nestled in a delicate cloud of fresh baby's breath with soft pink wrap.",
-      price: 5500,
-      image: "/bouquet-lily-serenity.jpg"
+      name: "The Grand Romance",
+      description: "A showstopping 50+ deep red Ecuadorian roses wrapped in dramatic black matte paper with gold ribbon.",
+      price: 8500,
+      image: "/bouquet2-romance.jpg"
     },
     {
       id: 203,
-      name: "Royal Orchid Elegance",
-      description: "Graceful, long-lasting exotic orchid stems accented with ethereal baby's breath in frosted luxury wrap.",
-      price: 6200,
-      image: "/bouquet-orchid-elegance.jpg"
+      name: "Lavender Dreams",
+      description: "Dreamy purple roses, white lisianthus & fragrant lavender in French frosted tissue wrapping.",
+      price: 6000,
+      image: "/bouquet3-lavender.jpg"
     },
     {
       id: 204,
-      name: "Golden Chrysanthemum Sunshine",
-      description: "Vibrant, uplifting chrysanthemums paired with fluffy baby's breath in natural eco-chic kraft wrapping.",
-      price: 3800,
-      image: "/bouquet-chrysanthemum-sunshine.jpg"
+      name: "Sunshine Morning",
+      description: "Bright yellow roses & sunflowers with eucalyptus greenery wrapped in natural kraft paper.",
+      price: 4000,
+      image: "/bouquet4-sunshine.jpg"
     },
+
+    // New Additions: Handcrafted with Available Fresh Blooms
     {
       id: 205,
-      name: "Pure Whisper Baby's Breath Cloud",
-      description: "An ethereal, dreamy giant cloud bouquet of pure white baby's breath (Gypsophila) tied with a satin ribbon.",
-      price: 3500,
-      image: "/bouquet-babys-breath-cloud.jpg"
+      name: "The Classic Red Rose",
+      description: "A romantic hand-tied bouquet of 12 fresh velvety deep red roses with baby's breath filler, wrapped in luxury matte black florist paper.",
+      price: 4800,
+      image: "/bouquet-red-rose.jpg"
     },
     {
       id: 206,
-      name: "The Imperial Rose & Lily Harmony",
-      description: "Our grandest arrangement combining bold crimson red roses, fragrant oriental lilies, and baby's breath.",
-      price: 6800,
-      image: "/bouquet-rose-lily-harmony.jpg"
+      name: "White Lily Serenity",
+      description: "Stunning fresh, fragrant white oriental lilies with open blooms and green buds, wrapped in soft blush pink Korean matte paper with ribbon.",
+      price: 5500,
+      image: "/bouquet-white-lily.jpg"
     },
     {
       id: 207,
-      name: "Rose & Chrysanthemum Delight",
-      description: "Velvety red roses harmonized with crisp white chrysanthemums and airy baby's breath in Korean style wrap.",
-      price: 4500,
-      image: "/bouquet-rose-chrysanthemum.jpg"
+      name: "Exotic Orchid Elegance",
+      description: "Exquisite, long-lasting purple and white tropical Dendrobium orchids, wrapped in frosted translucent Korean paper with an elegant ribbon.",
+      price: 6200,
+      image: "/bouquet-purple-orchid.jpg"
     },
     {
       id: 208,
-      name: "Orchid & Lily Whispering Grace",
-      description: "A premium statement arrangement featuring exotic orchid sprays, fragrant white lilies, and baby's breath.",
-      price: 6500,
-      image: "/bouquet-orchid-whisper.jpg"
+      name: "Golden Chrysanthemum Sunshine",
+      description: "A cheerful, vibrant hand-tied bouquet of fresh sunny yellow and crisp white chrysanthemums, wrapped in natural brown kraft paper with a satin bow.",
+      price: 3800,
+      image: "/bouquet-chrysanthemum.jpg"
+    },
+    {
+      id: 209,
+      name: "Baby's Breath Cloud",
+      description: "A dreamy giant cloud bouquet made of 100% pure white Baby's Breath (Gypsophila), wrapped in soft ivory and frosted paper with a delicate ribbon.",
+      price: 3500,
+      image: "/bouquet-babys-breath.jpg"
     }
   ];
 
