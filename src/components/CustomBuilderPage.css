@@ -71,6 +71,24 @@
   padding: 40px 40px 0;
 }
 
+@media (min-width: 1024px) {
+  .builder-layout {
+    max-width: min(94vw, 1720px);
+    padding: 40px 36px 0;
+    gap: 48px;
+    grid-template-columns: 1fr 380px;
+  }
+}
+
+@media (min-width: 1440px) {
+  .builder-layout {
+    max-width: min(92vw, 1760px);
+    padding: 40px 48px 0;
+    gap: 56px;
+    grid-template-columns: 1fr 420px;
+  }
+}
+
 /* ── Steps ───────────────────────────────────────────────────── */
 .builder-step {
   background: white;

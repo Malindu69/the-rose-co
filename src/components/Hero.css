@@ -11,6 +11,18 @@
   align-items: center;
 }
 
+@media (min-width: 1200px) {
+  .hero-container {
+    gap: 70px;
+  }
+  .hero-subtitle {
+    max-width: 640px;
+  }
+  .hero-image-card {
+    max-width: 500px;
+  }
+}
+
 .hero-pill {
   display: inline-flex;
   align-items: center;
